@@ -5,10 +5,12 @@
 ### Course Description:
 In this advanced course students will investigate current server based virtualization solutions used in the modern enterprise. This investigation will focus on how these technologies can be leveraged for server consolidation and automation. Students will also be exposed to advanced Windows Active Directory configurations and highly available environments.
 
+## Table of Contents:
+
 ### Milestones:
 * [[Milestone 1 - Hypervisor Setup]]
 
-### Table of Contents:
+### Misc Docs/Notes:
 * [[Labs]]
 * [[Assignments]]
 * [[Notes & Documentation]]
