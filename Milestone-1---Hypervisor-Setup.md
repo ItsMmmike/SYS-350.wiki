@@ -5,6 +5,8 @@ In this Milestone we focus on the installation and basic networking setup of an 
 
 
 ***
+## Deliverables
+
 Deliverable 1 - Screenshot showing a successful login on my ESXi host server (192.168.3.213) as the root user.
 
 ![image](https://github.com/user-attachments/assets/70d2d0a3-f846-4d06-b97f-9a1307bfa500)
