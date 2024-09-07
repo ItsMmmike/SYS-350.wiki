@@ -1,5 +1,5 @@
 # Overview
-In this Milestone we focus on the installation and basic networking setup of an ESXi Server. VMware's ESXi Server is a type 1 hypervisor, which is a type of virtualization server which runs on the bare metal. This is useful as it allows businesses and organizations to run large numbers of VMs and virtual environments in a more centralized location. For our class environment we are using ESXi (ver. here) in order to learn how to create and manage a hypervisor server
+In this Milestone we focus on the installation and basic networking setup of an ESXi Server. For our class environment we are using VMware ESXi v8.0.0 in order to learn how to create and manage a hypervisor server environment. VMware ESXi Server is a "Type 1 Hypervisor", which is a type of virtualization server which runs on a bare metal system. This is useful as it allows businesses and organizations to run large numbers of VMs and virtual environments in a more centralized location. 
 
 ## ESXi Installation on SuperMicro Server
 
