@@ -4,6 +4,7 @@ In this Milestone we focus on the installation and basic networking setup of an 
 ## Milestone 1 Guides:
 * [[Installing ESXi onto SuperMicro Server]]
 * [[ESXi Host Configuration]]
+* [[VM Configuration]]
 
 
 ***
