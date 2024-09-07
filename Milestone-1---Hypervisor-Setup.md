@@ -9,6 +9,7 @@ Deliverable 1 - Screenshot showing successful login to your ESXi host with IP in
 
 ![image](https://github.com/user-attachments/assets/5002186d-1dc3-4bc5-955d-45788fcdb9b0)
 
+![image](https://github.com/user-attachments/assets/70d2d0a3-f846-4d06-b97f-9a1307bfa500)
 
 Deliverable 2 - Screenshot showing your two datastores, where the second one has a directory of two iso files
 
