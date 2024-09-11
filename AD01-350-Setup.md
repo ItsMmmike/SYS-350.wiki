@@ -1,3 +1,26 @@
+## Installing WinSrv2019 Standard Eval (Desktop)
+> In this milestone, I configure an AD server which will provide ADDS, DNS, and DHCP services for my local vCenter environment.
+
+* First I created a new VM on my ESXi host with the following specs:
+  * Name: `AD01-350`
+  * 2 CPU
+  * 8GB RAM
+  * 60GB Storage
+  * CD/ROM: "Win_Srv_2019-Installer.iso"
+
+* Select `Windows Server 2019 Standard Evaluation (Desktop Experience)` for installation
+
+![image](https://github.com/user-attachments/assets/b55b353a-316c-4d50-ad14-eb626762c42d)
+
+* Continue selecting the default options for the installation configuration (Agree to the Terms and Conditions, and select storage devices) and then start the installer.
+
+## Sysprepping A Base Snapshot
+* On first startup, Press `Ctrl + Shift + F3` to skip Admin Password (useful for sysprepping a clean base image)
+* 
+* Step needed to complete task
+
+(screenshots)
+
 ## Task Title
 > Mini info blurb here
 * Step needed to complete task
