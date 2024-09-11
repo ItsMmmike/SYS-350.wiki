@@ -26,6 +26,8 @@ From here, the following steps need to be configured before the ESXi Installatio
 
 ![image](https://github.com/user-attachments/assets/e60bf850-8064-4139-9245-81c2bcd66e76)
 
+* **==IMPORTANT==** Following this, Configure a new password for the ESXi Root User (*Note: We will need to use this password again at a later time to login and configure the server further via the Shell Console/Web Interface)
+
 * Continue past CPU Errors (if any - you may get this error if you are using an unsupported CPU)
 
 ![image](https://github.com/user-attachments/assets/5294a62c-15f6-4169-91ba-2154e1cd68f3)
@@ -41,3 +43,6 @@ From here, the following steps need to be configured before the ESXi Installatio
 * After the installation is complete, your screen should look similar to the image below VV (ESXi Shell Console)
 
 ![image](https://github.com/user-attachments/assets/e400fd01-dd15-4807-ad21-294ca94b1db7)
+
+## Configuring ESXi Networking and Host Management Interface
+* Using IPMI to access the ESXi Shell Console on the host system, Press `F2`
