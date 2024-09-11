@@ -7,6 +7,9 @@ In this Milestone we focus on the installation and basic networking setup of an 
 * [[ESXi Host Configuration]]
 * [[VM Configuration]]
 
+## Reflection:
+Overall, I found this milestone to be fairly straightforward. I though it was interesting learning how to troubleshoot on physical hardware as I've typically worked in virtually simulated environments in previous classes. One thing that I had difficulty with was figuring out how to acquire licensing for my VMware ESXi and vSpehre Servers as well as finding where to download their respective ISO installers on Broadcom's website.
+> Note: A useful guide for finding and downloading ESXi ISOs can be found --> [Here](https://knowledge.broadcom.com/external/article?articleId=366685)
 
 ***
 ## Deliverables
