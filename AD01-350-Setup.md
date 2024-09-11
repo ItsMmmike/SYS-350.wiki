@@ -6,6 +6,7 @@
   * 2 CPU
   * 8GB RAM
   * 60GB Storage (Thin Provision)
+  * NET-Adapter_1: (VM Network)
   * CD/ROM: "Win_Srv_2019-Installer.iso"
 
 * Select `Windows Server 2019 Standard Evaluation (Desktop Experience)` for installation
