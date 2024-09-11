@@ -5,7 +5,7 @@
   * Name: `AD01-350`
   * 2 CPU
   * 8GB RAM
-  * 60GB Storage
+  * 60GB Storage (Thin Provision)
   * CD/ROM: "Win_Srv_2019-Installer.iso"
 
 * Select `Windows Server 2019 Standard Evaluation (Desktop Experience)` for installation
