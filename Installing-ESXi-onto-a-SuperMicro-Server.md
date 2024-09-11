@@ -45,7 +45,7 @@ From here, the following steps need to be configured before the ESXi Installatio
 
 ![image](https://github.com/user-attachments/assets/e400fd01-dd15-4807-ad21-294ca94b1db7)
 
-
+***
 
 ## Configuring ESXi Networking and Host Management Interface
 * Using IPMI to access the ESXi Shell Console on the host system, Press `F2` to configure/edit the system settings (*root user creds needed)
