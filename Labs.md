@@ -2,4 +2,4 @@
 
 ***
 * [[Lab_Template]]
-* [[Milestone_Starter Template]]
+* [[Milestone_Starter_Template]]
