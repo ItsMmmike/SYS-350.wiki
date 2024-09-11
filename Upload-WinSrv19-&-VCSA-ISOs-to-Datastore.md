@@ -3,4 +3,4 @@
 
 * First, I logged into my `ESXi Server` > Navigated to my `Datastore1-Super13` > And lastly uploaded both ISO files to my `ISOs Directory`
 
-(screenshot)
+![image](https://github.com/user-attachments/assets/a00b556a-423a-4794-b6ea-3b741f6ca759)
