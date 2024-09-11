@@ -17,7 +17,10 @@
 
 ## Sysprepping A Base Snapshot
 * On first startup, Press `Ctrl + Shift + F3` to skip Admin Password (useful for sysprepping a clean base image)
-* 
+* Following this, Navigate to Windows Settings + make sure that the Current windows system is up to date before continuing to the next step
+* (Info on how to configure SSH goes here - you also want to ensure that you have key access available if you need it)
+* Also take a pre-config snapshot??
+
 * Step needed to complete task
 
 (screenshots)
