@@ -20,6 +20,7 @@
 * Following this, Navigate to Windows Settings + make sure that the Current windows system is up to date before continuing to the next step
 * (Info on how to configure SSH goes here - you also want to ensure that you have key access available if you need it)
 * Also take a pre-config snapshot??
+* Setting up OpenSSH for windows Server 2019 --> Useful Link [Here](https://techcommunity.microsoft.com/t5/itops-talk-blog/installing-and-configuring-openssh-on-windows-server-2019/ba-p/309540)
 
 * Step needed to complete task
 
