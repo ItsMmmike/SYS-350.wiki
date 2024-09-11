@@ -56,9 +56,24 @@ From here, the following steps need to be configured before the ESXi Installatio
 > Note: This setup is using the specs for the class network configuration
 
 ### Configuring a Static IPv4 Address
-* Once logged into the ESXi Shell --> Navigate to `Configure Management Networks` > Select `IPv4 Configuration` and configure the necessary IP Settings
+* Once logged into the ESXi Shell --> Navigate to `Configure Management Networks` > Select `IPv4 Configuration` and configure the necessary IP Settings as shown below:
+
+![image](https://github.com/user-attachments/assets/2018694c-1519-4f59-9e88-7ab88edbc261)
 
 ### Configuring DNS
+* To configure DNS settings for the ESXi Host Server --> Navigate to `Configure Management Networks` > Select `DNS Configuration` and configure the necessary DNS Settings as shown below:
+
+![image](https://github.com/user-attachments/assets/61786807-a779-429c-9268-ce1361022b6e)
+
 
 ### Configuring the ESXi Server's Host Management Network Adapter
+* In order to be able to remotely connect to the ESXi Server's Host Management network over the local network, we must first use an Ethernet/Network Cable to connect an available Network Adapter on the Server to the LAN (via Switch Port).
+* Following this --> Navigate to `Configure Management Networks` > Select `Network Adapters` and Set the Management Network adapter to the newly connected interface (in this case, I am using `vmnic1` as my management port)
+
+![image](https://github.com/user-attachments/assets/ee5caa1c-c1bb-4da6-bb3b-eec4842cb893)
+
+* Exit back to the ESXi Shell Main menu and verify network connectivity using the `Test Management Network` menu
+* If the tests were successful, you should now be able to navigate to the ESXi Host Server's Web Management Interface via Web Browser
+
+![image](https://github.com/user-attachments/assets/3edbf69f-e0f7-4aca-a08c-e8498a3346e9)
 
