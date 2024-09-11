@@ -45,5 +45,20 @@ From here, the following steps need to be configured before the ESXi Installatio
 
 ![image](https://github.com/user-attachments/assets/e400fd01-dd15-4807-ad21-294ca94b1db7)
 
+
+
 ## Configuring ESXi Networking and Host Management Interface
-* Using IPMI to access the ESXi Shell Console on the host system, Press `F2`
+* Using IPMI to access the ESXi Shell Console on the host system, Press `F2` to configure/edit the system settings (*root user creds needed)
+* The final setup should look similar to the image below, additionally your system should also be able to ping the default gateway, DNS Server, and or the internet (if available).
+
+![image](https://github.com/user-attachments/assets/8bc8ad01-8452-4f24-9a0f-7f609c4d3277)
+
+> Note: This setup is using the specs for the class network configuration
+
+### Configuring a Static IPv4 Address
+* Once logged into the ESXi Shell --> Navigate to `Configure Management Networks` > Select `IPv4 Configuration` and configure the necessary IP Settings
+
+### Configuring DNS
+
+### Configuring the ESXi Server's Host Management Network Adapter
+
