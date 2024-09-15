@@ -21,6 +21,3 @@ Deliverable 2 - Description goes here
 
 Deliverable 3 - Description goes here
 (Screenshot)
-
-Deliverable # - Description goes here
-(Screenshot)
