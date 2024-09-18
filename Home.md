@@ -11,6 +11,7 @@ In this advanced course students will investigate current server based virtualiz
 * [[Milestone 1 - Hypervisor Setup]]
 * [[Milestone 2 - AD, vCenter, and SSO]]
 * [[Milestone 3 - Nested Virtualization and Templates]]
+* [[Milestone 4 - Automating vCenter API]]
 
 ### Misc Docs/Notes:
 * [[Labs]]
