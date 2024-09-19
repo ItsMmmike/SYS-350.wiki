@@ -15,5 +15,8 @@ In this advanced course students will investigate current server based virtualiz
 
 ### Misc Docs/Notes:
 * [[Labs]]
+
+<!---
 * [[Assignments]]
 * [[Notes & Documentation]]
+-->
