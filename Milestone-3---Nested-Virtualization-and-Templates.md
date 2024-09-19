@@ -10,14 +10,15 @@ In this Milestone, we will expand our vCenter architecture with 3 new hypervisor
 
 ***
 ## Deliverables
-Deliverable # - Description goes here
+Deliverable 1 - Screenshot showing the A records for the `Nested 1-3` ESXi servers successfully created on my DNS.
+
+![image](https://github.com/user-attachments/assets/56d4765c-2204-4c2a-808a-8b301f7b4003)
+
+Deliverable 2 - Screenshot of my 4 ESXi Hypervisor Servers successfully added to my SYS350 vCenter Cluster.
 (Screenshot)
 
-Deliverable # - Description goes here
+Deliverable 3 - Screenshot of the Cloning Task as shown in the vCenter Task Console showing a successful deployment of a new Ubuntu VM via Template.
 (Screenshot)
 
-Deliverable # - Description goes here
-(Screenshot)
-
-Deliverable # - Description goes here
-(Screenshot)
+Deliverable 4.1 + 4.2 - Screenshots of me using a Template to successfully deploy a clone of a Rocky VM as well as verification that the VM's custom IP configuration was able to be applied.
+(Screenshots)
