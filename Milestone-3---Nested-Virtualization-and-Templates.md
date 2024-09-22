@@ -15,7 +15,8 @@ Deliverable 1 - Screenshot showing the A records for the `Nested 1-3` ESXi serve
 ![image](https://github.com/user-attachments/assets/56d4765c-2204-4c2a-808a-8b301f7b4003)
 
 Deliverable 2 - Screenshot of my 4 ESXi Hypervisor Servers successfully added to my SYS350 vCenter Cluster.
-(Screenshot)
+
+![image](https://github.com/user-attachments/assets/979f859b-50d6-47f2-a3a6-f9b86971dddb)
 
 Deliverable 3 - Screenshot of the Cloning Task as shown in the vCenter Task Console showing a successful deployment of a new Ubuntu VM via Template.
 (Screenshot)
