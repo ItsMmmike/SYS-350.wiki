@@ -2,7 +2,7 @@
 Automating vCenter API
 
 ## Guide Pages:
-* [[Installing VSCode + Pyvmomi on Debian/Ubuntu]]
+* [[Prereqs]]
 * [[temp]]
 
 
