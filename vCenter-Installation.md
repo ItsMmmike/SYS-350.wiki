@@ -52,3 +52,4 @@ w32tm /resync
 
 ### Additional Resources Here:
 * https://docs.vultr.com/how-to-set-the-timezone-and-configure-ntp-on-windows-server
+* https://www.ntppool.org/en/use.html
