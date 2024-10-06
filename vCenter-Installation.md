@@ -49,3 +49,6 @@ w32tm /resync
 * A successful Windows NTP Time Sync should look similar to the screenshot below VV
 
 ![image](https://github.com/user-attachments/assets/64ffd4cf-f825-4e39-a893-624742a4df3c)
+
+### Additional Resources Here:
+* https://docs.vultr.com/how-to-set-the-timezone-and-configure-ntp-on-windows-server
