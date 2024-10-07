@@ -25,6 +25,6 @@ Deliverable 3 - Screenshot of the Cloning Task as shown in the vCenter Task Cons
 
 Deliverable 4.1 + 4.2 - Screenshots of me using a Template to successfully deploy a clone of a Rocky VM as well as verification that the VM's custom IP configuration was able to be applied.
 
-
+![image](https://github.com/user-attachments/assets/c9cefff1-485a-49bc-9c23-2e84675bb793)
 
 ![image](https://github.com/user-attachments/assets/d182afc7-f036-4b19-9259-8adde9b0019d)
