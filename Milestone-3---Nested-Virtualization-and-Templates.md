@@ -18,7 +18,7 @@ Deliverable 2 - Screenshot of my 4 ESXi Hypervisor Servers successfully added to
 
 ![image](https://github.com/user-attachments/assets/979f859b-50d6-47f2-a3a6-f9b86971dddb)
 
-Deliverable 3 - Screenshot of the Cloning Task as shown in the vCenter Task Console showing a successful deployment of a new Ubuntu VM via Template.
+Deliverable 3 - Screenshot of the Cloning Task as shown in the vCenter Task Console showing a successful deployment of a new Kali VM via Template.
 
 ![image](https://github.com/user-attachments/assets/66fee8ed-cc53-41ac-af39-c7b271886879)
 
