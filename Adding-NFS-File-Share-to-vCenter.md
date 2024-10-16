@@ -34,3 +34,6 @@ Screenshot of me successfully adding the `Super13-NFS-Shared` Datastore to vCent
 
 Screenshot of a successful "Super13.txt" test file upload to the new "Super13-NFS-Shared" Datastore Network Share:
 
+![{0CFA2E48-F069-49BC-A11F-683A0CDC104F}](https://github.com/user-attachments/assets/f9a0e921-fbdb-4ae6-a050-bb94ddc71f91)
+
+
