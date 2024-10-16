@@ -7,8 +7,17 @@
 
 * From here, I used the following specs for configuring my new NFS vCenter Datastore:
 
-(chart here)
+Configuration Setting | Value
+-- | --
+Type: | NFS
+NFS Version: | 4.1
+Datastore Name: | Super13-NFS-Shared
+Folder: | /var/nfs/share
+Server: | 192.168.3.190
+Kerberos Auth: | No Kerberos Auth
+
+> Note: Make sure to click "Add" when configuring Server IP/Address
 
 The completed configuration should look similar to below VV
 
-![{EB6A7271-E4C2-40EC-AE51-AE91E42ACD31}](https://github.com/user-attachments/assets/0561b8ef-1148-4027-974c-c68f0388ba43)
+![{C5FCB5D6-4BA0-430F-B518-A8BB2E57C63F}](https://github.com/user-attachments/assets/ffa87b00-9fbe-4ce0-93a4-8c8b857d4cd7)
