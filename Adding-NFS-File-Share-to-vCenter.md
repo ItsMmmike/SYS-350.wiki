@@ -26,3 +26,11 @@ Screenshot of me successfully adding the `Super13-NFS-Shared` Datastore to vCent
 
 ![{E04BCBF9-D6E2-40E9-8C95-B6D75F8A21AD}](https://github.com/user-attachments/assets/2a1bab59-e9a7-4af6-ab6e-85fceebf079f)
 
+## Uploading a File to the New NFS Share Datastore
+> In order to verify that the new Datastore is working, we can upload a small ("Super13") test txt file to the NFS Share.
+
+* To complete this task, first create the txt file on your host system (Mgmt01)
+* From here, we can navigate over to the Datastore Tab > Select the NFS Datastore ("Super13-NFS-Shared") > Select "Files" > Click "Upload Files" and upload the test file on your host system to the NFS File Share (*See below)
+
+Screenshot of a successful "Super13.txt" test file upload to the new "Super13-NFS-Shared" Datastore Network Share:
+
