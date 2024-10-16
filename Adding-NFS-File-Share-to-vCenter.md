@@ -8,3 +8,7 @@
 * From here, I used the following specs for configuring my new NFS vCenter Datastore:
 
 (chart here)
+
+The completed configuration should look similar to below VV
+
+![{EB6A7271-E4C2-40EC-AE51-AE91E42ACD31}](https://github.com/user-attachments/assets/0561b8ef-1148-4027-974c-c68f0388ba43)
