@@ -21,3 +21,8 @@ Kerberos Auth: | No Kerberos Auth
 The completed configuration should look similar to below VV
 
 ![{C5FCB5D6-4BA0-430F-B518-A8BB2E57C63F}](https://github.com/user-attachments/assets/ffa87b00-9fbe-4ce0-93a4-8c8b857d4cd7)
+
+Screenshot of me successfully adding the `Super13-NFS-Shared` Datastore to vCenter:
+
+![{E04BCBF9-D6E2-40E9-8C95-B6D75F8A21AD}](https://github.com/user-attachments/assets/2a1bab59-e9a7-4af6-ab6e-85fceebf079f)
+
