@@ -28,8 +28,10 @@ Deliverable 4 - Screenshot of the "alice" user successfully demonstrating their 
 
 ![image](https://github.com/user-attachments/assets/9f492294-621b-431b-a522-8731f9b47e18)
 
-Deliverable 5 - Description goes here
-(Screenshot)
+Deliverable 5 - Screenshot of the "bob" user successfully able to login to vCenter and view VMs under the "shared-vms" folder. Additionally, the "bob" user is unable to take a Snapshot of the VM due to insufficent User Permissions configured for bob's user ("sys350-power-user" group only has "VM Console User" access).
+
+![image](https://github.com/user-attachments/assets/cba8d751-0460-4693-a427-86bc752e47f6)
+
 
 Deliverable 6 - Description goes here
 (Screenshot)
