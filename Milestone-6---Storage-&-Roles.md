@@ -19,8 +19,10 @@ Deliverable 2 - Screenshot of a successful "Super13.txt" test file upload to the
 
 ![{0CFA2E48-F069-49BC-A11F-683A0CDC104F}](https://github.com/user-attachments/assets/f9a0e921-fbdb-4ae6-a050-bb94ddc71f91)
 
-Deliverable 3 - Description goes here
-(Screenshot)
+Deliverable 3 - Screenshot of me successfully creating a new "Super13-Rocky-NFS" VM using my Rocky 9 Base Template and the "Super13-NFS-VMs" Datastore.
+
+![image](https://github.com/user-attachments/assets/7c8d0172-05c1-451a-9da6-768a1a3a8168)
+
 
 Deliverable 4 - Description goes here
 (Screenshot)
