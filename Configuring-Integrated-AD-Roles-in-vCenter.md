@@ -29,4 +29,28 @@
 
 ![image](https://github.com/user-attachments/assets/edf293e0-ee06-4bb8-ade8-60bb7974fb0a)
 
+### Cloning and Modifying an Existing vCenter Role
+> In the event that you need to restrict/modify user permissions for an existing vCenter Role, the selected Role can be Cloned in order to create a new Role with the necessary permissions for your environment's needs. 
+
+In this example, I clone and configure the vCenter "VM Console User" Role into a new "Virtual Machine console no power user" Role which has the same permission access - just without the ability for the user to configure VM Power Settings.
+
+* To Clone an Existing vCenter Role, I first navigated to vCenter > Opened the left side menu > Selected "Administration" > Under "Access Control", Selected "Roles"
+
+* Under "Roles" I selected the "Virtual Machine console user" Role and clicked on "Clone" (*As shown below)
+
+![image](https://github.com/user-attachments/assets/5a4485b1-6d4e-46c3-9096-c1c663c7f8d8)
+
+![image](https://github.com/user-attachments/assets/723788f0-077f-4aaa-a23f-434cee17c683)
+
+* From here, I specified a name for the new Cloned Role ("Virtual Machine console no power user") 
+
+* Lastly, I modified the new "Virtual Machine console no power user" Role by clicking "Edit" > Selecting "Virtual Machine" permissions and unchecking the options for the user to Power On/Off, Reset, and Suspend their VM.
+
+![image](https://github.com/user-attachments/assets/e9031332-8087-4ec2-b343-e7d64399bd0d)
+
+* To verify the permission functionality of the new role, I changed the permissions of "sys350-restricted-user" group under the "shared-vms" folder to have the new "Virtual Machine console no power user" Role. After the change, I confirmed that the "bob" user no longer had the ability to manage power settings for VMs under the "shared-vms" folder.
+
+![image](https://github.com/user-attachments/assets/1a480228-853a-4ea5-abd7-5ba64fb23a60)
+
+
 
