@@ -7,7 +7,7 @@
 * [[Configuring Integrated AD Roles in vCenter]]
 
 ## Reflection:
-* Overall I found this lab to be fairly straightforward as I was able to configure NFS Shares Datastores as well as AD RBAC Permissions for vCenter without much issue. One key takeaway that I found interesting was learning about how NFS 4.1 is more secure than NFS 3 due to its support for Kerberos Authentication, which can help to prevent unauthorized access to the NFS Share (albeit we did not use Kerberos Authentication for our NFS shares in this lab).
+Overall I found this lab to be fairly straightforward as I was able to configure NFS Shares Datastores as well as AD RBAC Permissions for vCenter without much issue. I liked being able to configure user permissions for vCenter using AD User Groups as it seems useful for managing user access to VMs in larger Enterprise Environments.One key takeaway that I found interesting was learning about how NFS 4.1 is more secure than NFS 3 due to its support for Kerberos Authentication, which can help to prevent unauthorized access to the NFS Share (albeit we did not use Kerberos Authentication for our NFS shares in this lab).
 
 ***
 ## Deliverables
