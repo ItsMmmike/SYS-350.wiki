@@ -23,5 +23,5 @@
 
 * From here, the "alice" user should now be able to login to vCenter and access VMs under their named user VM folder. Additionally, this shows that the AD User Permissions were successfully configured in vCenter.
 
-![image](https://github.com/user-attachments/assets/2ad3faaa-8964-467b-a0b9-4df96428e5c4)
+![image](https://github.com/user-attachments/assets/20b2a430-ca89-4c55-92cc-39d3b9c8297e)
 
