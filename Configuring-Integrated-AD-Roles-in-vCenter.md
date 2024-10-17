@@ -25,3 +25,8 @@
 
 ![image](https://github.com/user-attachments/assets/20b2a430-ca89-4c55-92cc-39d3b9c8297e)
 
+* This can also be verified by navigating to the "alice" user folder and checking the "Permissions" Tab. Here we should see that Alice is able to access this folder (as well as the VMs and Folders below it) as they are a part of the "sys350-power-user" AD group.
+
+![image](https://github.com/user-attachments/assets/edf293e0-ee06-4bb8-ade8-60bb7974fb0a)
+
+
