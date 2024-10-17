@@ -7,7 +7,7 @@
 * [[Configuring Integrated AD Roles in vCenter]]
 
 ## Reflection:
-(Info on what worked, what didn't, takeaways?)
+* Overall I found this lab to be fairly straightforward as I was able to configure NFS Shares Datastores as well as AD RBAC Permissions for vCenter without much issue. One key takeaway that I found interesting was learning about how NFS 4.1 is more secure than NFS 3 due to its support for Kerberos Authentication, which can help to prevent unauthorized access to the NFS Share (albeit we did not use Kerberos Authentication for our NFS shares in this lab).
 
 ***
 ## Deliverables
@@ -33,5 +33,7 @@ Deliverable 5 - Screenshot of the "bob" user successfully able to login to vCent
 ![image](https://github.com/user-attachments/assets/cba8d751-0460-4693-a427-86bc752e47f6)
 
 
-Deliverable 6 - Description goes here
-(Screenshot)
+Deliverable 6 - Screenshot of the "bob" user unable to manage Power Settings for VMs under the "share-vms" folder. This shows that the new "Virtual Machine console no power user" Role was properly configured to prevent users in the "sys350-restricted-user" group from modifying VM Power Settings in this folder.
+
+![image](https://github.com/user-attachments/assets/7e7379b7-89a8-4daf-82b2-d64cfcc16e2d)
+
