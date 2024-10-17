@@ -24,8 +24,9 @@ Deliverable 3 - Screenshot of me successfully creating a new "Super13-Rocky-NFS"
 ![image](https://github.com/user-attachments/assets/7c8d0172-05c1-451a-9da6-768a1a3a8168)
 
 
-Deliverable 4 - Description goes here
-(Screenshot)
+Deliverable 4 - Screenshot of the "alice" user successfully demonstrating their ability to login to vCenter and access VMs under their named user VM folder. Additionally, this shows that the AD User Permissions were successfully configured in vCenter.
+
+![image](https://github.com/user-attachments/assets/9f492294-621b-431b-a522-8731f9b47e18)
 
 Deliverable 5 - Description goes here
 (Screenshot)
