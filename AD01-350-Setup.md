@@ -82,9 +82,9 @@ Domain Name | michael.local
 > After setting up my AD Domain, We need to configure the following A + PTR Records for devices on the local network
 * I used the following table below to configure my domain's DNS Records on AD01
 
-DNS Records
---
-A Record | PTR Record
+
+A Record: | PTR Record:
+-- | --
 fw01 | 10.0.17.2
 mgmt01 | 10.0.17.100
 ad01-michael | 10.0.17.4
