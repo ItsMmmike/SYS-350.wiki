@@ -78,6 +78,24 @@ Domain Name | michael.local
 
 ![{5A6B2C90-A9A0-4AD2-9FE5-66A1EC166A3E}](https://github.com/user-attachments/assets/791f1a5f-603e-4a48-8d96-487b2a817f31)
 
+## Configuring DNS
+> After setting up my AD Domain, We need to configure the following A + PTR Records for devices on the local network
+* I used the following table below to configure my domain's DNS Records on AD01
+
+DNS Records
+--
+A Record | PTR Record
+fw01 | 10.0.17.2
+mgmt01 | 10.0.17.100
+ad01-michael | 10.0.17.4
+Super13 | 192.168.3.213
+vCenter | 10.0.17.3
+
+* Screenshot of me using the `Get-DnsServerResourceRecord` command in PowerShell to verify that my DNS Records were properly configured
+
+![{F56383CE-DE4E-4AC1-A6FC-328743833AAC}](https://github.com/user-attachments/assets/5bca949e-1aa1-44fd-b352-2b51d8232ba6)
+
+
 ## <title>
 > blurb
 * Info
