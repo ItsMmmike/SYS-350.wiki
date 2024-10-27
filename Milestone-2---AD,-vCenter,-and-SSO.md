@@ -8,7 +8,8 @@ In this Milestone, we learn how to integrate VMware vCenter with our ESXi Server
 * [[SSO Integration]]
 
 ## Reflection:
-(Info on what worked, what didn't, takeaways?)
+* Overall, my main takeaway from working on this milestone is to ensure that both your AD + ESXi hosts are using the same NTP Server since vCenter will not properly install if this step is not taken.
+* Additionally, a quick reminder to check if DNS is working properly --> Was unable to update vCenter Server due to AD01 not being able to resolve external DNS queries properly for some time.
 
 ***
 ## Deliverables
