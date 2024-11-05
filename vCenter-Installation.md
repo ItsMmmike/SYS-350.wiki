@@ -94,8 +94,25 @@ From here, we will need to wait ~10-30 minutes for the vCenter server VM to be d
 
 
 ## vCenter Web GUI Configuration
+> Here, we will add our existing ESXi Server and Datastore onto the new local vCenter environment
 
+* In a web browser, navigate to vCenter (`https://vcenter-server-name-here.name.local`) and Login using the vsphere.local SSO Admin User
+* Once your are logged into your environment, we can navigate over to the vCenter Inventory Tab, Right-Click and create "New Datacenter" (In this environment, I created a new "SYS350" datacenter)
 
+![image](https://github.com/user-attachments/assets/d7b306a1-c8cf-414d-97b4-f8341d768b61)
+
+![image](https://github.com/user-attachments/assets/dc3373a2-828e-4127-b015-613986e103e2)
+
+* From here, I can add my "Super13" ESXi Host Server to the "SYS350" Datacenter so that we can manage its VMs and virtual environment using vCenter.
+  * **Note: Make sure to disable "Lockdown mode" when joining a new ESXi host to the Datacenter as this can prevent regular access to the ESXi Host Server (configure accordingly depending on the needs of the environment you are supporting).
+
+![image](https://github.com/user-attachments/assets/7e1dcd1f-9b2d-4e52-a9e3-0440855a7d3c)
+
+![image](https://github.com/user-attachments/assets/4cbb0321-d2dc-42df-8f04-8e599270257f)
+> Screenshot of the initial config I used to add the ESXi Server to my new vCenter Datacenter
+
+![image](https://github.com/user-attachments/assets/e3bf8fc5-dc87-4eab-b8dc-9deae1574929)
+> Screenshot of my Super13 ESXi Server VMs now present on the vCenter Server
 
 ## Configuring NTP Servers for AD01
 
