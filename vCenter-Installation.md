@@ -53,22 +53,51 @@ From here, we will need to wait ~10-30 minutes for the vCenter server VM to be d
 > Screenshot of vCenter Server Installation Stage 1 successfully completed
 
 ### Installing VMWare VCSA/vCenter (Pt.2 Set Up vCenter Server)
-> For this next step, we will be configuring a
+> For this next step, we will be configuring some additional settings needed to finalize the installation of the vCenter Server
 
-* vCenter Server Configuration
+* During this step, the following setting will be configured:
+  * vCenter Server Configuration --> Here we need to set the vCenter Server to use the "pool.ntp.org" NTP Server in order to ensure that its system time can properly sync up to AD01 (**Important for when we configure AD SSO Logins + Join vCenter to AD)
 
-(Screenshot)
+![image](https://github.com/user-attachments/assets/34aeee69-3e5a-45e7-876a-3f9d52460eb0)
 
-* Next, create a new SSO Domain similar to the screenshot below (Note: This is the default SSO domain and admin users which can be used to log into vCenter and its web management console.
+* Next, create a new SSO Domain similar to the screenshot below (Note: This is the default SSO domain and admin users which can be used to log into vCenter and its admin management console)
+  * When prompted to create a "vsphere.local" admin user --> Make sure to keep these creds in a safe place as you can lock yourself out of your own vCenter environment without this.
+
+![image](https://github.com/user-attachments/assets/102e5454-c702-4690-b952-415b734b7a5b)
+
+* Note: When configuring this vCenter Environment --> We did not join CEIP (keep the box unchecked here)
+
+* Following this, click "Finish" to finalize the Stage 2 Installation
 
 * When Stage 2 completes, you should see a screen similar to the snapshot below. From here, we can now log into the vCenter Management Web 
 
+![image](https://github.com/user-attachments/assets/e3104d4c-40fa-4705-a2ed-9afd37a36e0a)
+
+## Configuring vCenter via the Web Server Management Console
+> Once vCenter has been installed, you can configure additional settings such as NTP, vCenter Server Access, as well as vCenter Updates
+
+* In order to access the Web Management Console, open a web broswer and navigate to `https://vcenter-server-name-here.name.local:5480`
+* Here I verify that the Time zone and NTP Settings are correct for my vCenter Server
+
+![image](https://github.com/user-attachments/assets/f4c48afd-7bf1-409b-9f78-2c8321cfd39f)
+
+* Lastly, I navigated over to the "Update" tab over in the vCenter Server Management console and made sure that my vcenter server was up to date.
+  * Note: Make sure that both your vCenter Server and AD01 DNS services are working as this can prevent vCenter Updates from working properly
+
+* Once the available updates load on screen, select the latest version and click "Stage and Install" to install the latest version of vCenter.
+
+![image](https://github.com/user-attachments/assets/7a106ab1-8016-49d4-b498-e02821be6e9f)
+
+> Screenshot of me Checkign CD ROM + URL sources for available vCenter Server Updates
+
+* After everything is up to date and rebooted, we can now move onto the configuration and management of the vCenter Environment
 
 
-## Configuring NTP Servers for both ESXi and AD01
+## vCenter Web GUI Configuration
 
-### ESXi NTP Config
 
+
+## Configuring NTP Servers for AD01
 
 ### WinSrv2019NTP Config (PowerShell)
 
