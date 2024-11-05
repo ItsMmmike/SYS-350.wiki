@@ -114,6 +114,17 @@ From here, we will need to wait ~10-30 minutes for the vCenter server VM to be d
 ![image](https://github.com/user-attachments/assets/e3bf8fc5-dc87-4eab-b8dc-9deae1574929)
 > Screenshot of my Super13 ESXi Server VMs now present on the vCenter Server
 
+### Adding new Licenses to an ESXi and vCenter Server
+> Important as vCenter requires a valid license in order to run properly (very likely that the system will shut down after the evaluation license period has ended)
+* In vCenter, you can apply new license keys for your ESXi or vCenter Servers by navigating to your Inventory View, Right-Clicking the respective Server Resource, and clicking on "Assign License".
+
+![image](https://github.com/user-attachments/assets/b027d74c-4d76-44d8-bedd-d2cd5cc650d3)
+> Screenshot of the steps used to assign a new License key onto a vCenter Server
+
+![image](https://github.com/user-attachments/assets/806d910a-a5fb-4b8c-b8ab-76ffc9205e19)
+> Screenshot of the steps used to assign a new License Key onto an ESXi Server
+
+
 ## Configuring NTP Servers for AD01
 
 ### WinSrv2019NTP Config (PowerShell)
