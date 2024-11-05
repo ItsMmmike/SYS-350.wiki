@@ -53,6 +53,15 @@ From here, we will need to wait ~10-30 minutes for the vCenter server VM to be d
 > Screenshot of vCenter Server Installation Stage 1 successfully completed
 
 ### Installing VMWare VCSA/vCenter (Pt.2 Set Up vCenter Server)
+> For this next step, we will be configuring a
+
+* vCenter Server Configuration
+
+(Screenshot)
+
+* Next, create a new SSO Domain similar to the screenshot below (Note: This is the default SSO domain and admin users which can be used to log into vCenter and its web management console.
+
+* When Stage 2 completes, you should see a screen similar to the snapshot below. From here, we can now log into the vCenter Management Web 
 
 
 
