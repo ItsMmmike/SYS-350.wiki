@@ -40,6 +40,7 @@
 
 ![image](https://github.com/user-attachments/assets/5b3d14fc-c36a-4e34-abe2-0755bef611ef)
 
+***
 
 From here, we will need to wait ~10-30 minutes for the vCenter server VM to be deployed and installed.
 
@@ -49,7 +50,7 @@ From here, we will need to wait ~10-30 minutes for the vCenter server VM to be d
 
 ![image](https://github.com/user-attachments/assets/dada86f3-88a2-4d3c-a026-180a313100c1)
 
-> Screenshot of Stage 1 of the vCenter Server Installation Process successfully completed
+> Screenshot of vCenter Server Installation Stage 1 successfully completed
 
 ### Installing VMWare VCSA/vCenter (Pt.2 Set Up vCenter Server)
 
