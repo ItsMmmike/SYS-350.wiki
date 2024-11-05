@@ -95,8 +95,3 @@ vCenter | 10.0.17.3
 
 ![{F56383CE-DE4E-4AC1-A6FC-328743833AAC}](https://github.com/user-attachments/assets/5bca949e-1aa1-44fd-b352-2b51d8232ba6)
 
-
-## <title>
-> blurb
-* Info
-(Screenshot)
