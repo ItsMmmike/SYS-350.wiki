@@ -14,6 +14,10 @@ In this advanced course students will investigate current server based virtualiz
 * [[Milestone 4 - Automating vCenter API]]
 * [[Milestone 5 - More vCenter Automation]]
 * [[Milestone 6 - Storage & Roles]]
+* [[Milestone 7 - VMWare Review / Skills Recap]]
+* [[Milestone 8 - Openstack]]
+* [[Milestone 9 - Openstack Tutorials]]
+* [[Milestone 10 - Openstack & Windows]]
 
 ### Misc Docs/Notes:
 * [[Labs]]
