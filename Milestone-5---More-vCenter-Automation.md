@@ -6,4 +6,4 @@ In this Milestone, we continue learning about implementing scripts in order to h
 
 ***
 ## Deliverables
-Deliverable 1 - Link to my Milestone 5 Pyvmomi VM management functions can be found --> [Here](https://github.com/ItsMmmike/SYS-350/blob/main/Milestone%204/milestone5_functions.py)
+**Deliverable 1** - Link to my Milestone 5 Pyvmomi VM management functions can be found --> [Here](https://github.com/ItsMmmike/SYS-350/blob/main/Milestone%204/milestone5_functions.py)
