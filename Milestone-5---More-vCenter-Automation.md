@@ -1,13 +1,9 @@
 # Overview
-(Descrp of task)
-
-## Guide Pages:
-* [[Guide_Page_Template]]
+In this Milestone, we continue learning about implementing scripts in order to help manage an Enterprise Virtual Environment such as VMWare vCenter. We build upon our pre-existing Milestone 4 Pyvmomi Script by implementing additional VM specific management functions and menu option to more easily manage the vCenter virtual environment via the API.
 
 ## Reflection:
 (Info on what worked, what didn't, takeaways?)
 
 ***
 ## Deliverables
-Deliverable # - Description goes here
-(Screenshot)
+Deliverable 1 - Link to my Milestone 5 Pyvmomi VM management functions can be found --> [Here](https://github.com/ItsMmmike/SYS-350/blob/main/Milestone%204/milestone5_functions.py)
