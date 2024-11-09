@@ -4,7 +4,7 @@ In this milestone, we demonstrate our knowledge working within vCenter/ESXi by d
 ## Objective
 The completed vCenter environment build should look similar to the diagram below:
 
-![image](https://github.com/user-attachments/assets/707ed2b9-517b-4fd0-9bb3-3b7a3741430a)
+![image](https://github.com/user-attachments/assets/a7f61818-a279-47a1-bc88-ff4e8688878a)
 
 
 ## Guide Pages:
