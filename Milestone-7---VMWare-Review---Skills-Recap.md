@@ -12,4 +12,6 @@ The completed vCenter environment build should look similar to the diagram below
 * [[Configuring Additional Isolated Port Groups on vCenter]]
 
 ## Reflection:
-(Info on what worked, what didn't, takeaways?)
+* Overall, I thought that this lab was fairly straightforward and fun review lab of our vCenter/ESXi server environment.
+* The only thing that gave me a bit of trouble was configuring the PFSense Firewall Rules as this is something that I wasn't as familiar with (this was resolved after doing a bit more additional research into the topic).
+* Looking back, I found that vCenter provided similar features to other hypervisors that I've worked with in the past. In this sense, I look forward to seeing how much of these concepts will carry over in the next environment when we deploy OpenStack.
