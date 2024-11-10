@@ -1,5 +1,5 @@
-## Adding New Networks to a PFSense Router
-> In this milestone lab, we need to add additional network adapters to our PFSense router in order to enable
+## Adding New Networks and Firewall Rules to a PFSense Router
+> In this milestone, we need to add additional networks to our PFSense router in order to suit the needs of the lab's network environment. This guide will briefly cover how to add new network adapters to a PFSense router, basic interface configuration as well as how to set up necessary firewall rules.
 
 ### Pre-Reqs:
 * First make sure that the necessary port groups have been created before continuing with this configuration (
