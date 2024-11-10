@@ -22,7 +22,7 @@
 > (*Also keep track of each adapter’s MAC Address - this must match to their corresponding network)
 
 ![image](https://github.com/user-attachments/assets/470cd64c-98a2-45d7-95d2-8f43257909ab)
-> Screenshot of the configuration used for my DMZ Network Interface
+> ^^ Screenshot of the configuration used for my DMZ Network Interface
 
 ![image](https://github.com/user-attachments/assets/c5b2fd7b-0236-4cbe-b65c-583abed9c664)
-> Screenshot of the configured network adapters on my PFSense Router
+> ^^ Screenshot of the configured network adapters on my PFSense Router
