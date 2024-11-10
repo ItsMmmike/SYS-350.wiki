@@ -8,8 +8,8 @@ The completed vCenter environment build should look similar to the diagram below
 
 
 ## Guide Pages:
-* [[Configuring New Networks/Firewalls on a PFSense Router]]
 * [[Configuring Additional Isolated Port Groups on vCenter]]
+* [[Configuring New Networks/Firewall Settings on a PFSense Router]]
 
 ## Reflection:
 * Overall, I thought that this lab was fairly straightforward and fun review lab of our vCenter/ESXi server environment.
