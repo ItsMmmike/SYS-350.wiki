@@ -6,7 +6,9 @@ In this Milestone, we will expand our vCenter architecture with 3 new hypervisor
 * [[Creating VM Templates]]
 
 ## Reflection:
-(Info on what worked, what didn't, takeaways?)
+* Overall I thought that this milestone was fairly straightforward. I found it interesting being able to host nested ESXi Servers within my vCenter environment as it can be a useful for testing a clustered environment or various different hypervisors with limited resources.
+* I also appreciated being able to create VM templates and specifications as it can allow for a more efficient and standardized deployment of base VMs for use in various different setups and environments.
+* Lastly, one takeaway from this milestone lab was to ensure that VMWare Tools is both Installed _and_ Running (on boot) before you take your base VM template/image as this can prevent you from being able to properly manage your VM clones post deployment.
 
 ***
 ## Deliverables
