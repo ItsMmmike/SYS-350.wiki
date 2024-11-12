@@ -17,11 +17,16 @@ Deliverable 1 - Screenshot of a successful SSH from Mgmt1 to michael-adm@michael
 
 ![image](https://github.com/user-attachments/assets/f24d699e-dd75-45cb-ba8d-daa3e93cf1b0)
 
-Deliverable 2 - Description goes here
+Deliverable 2 - Screenshots showing my current vCenter Version (v8.0.3), valid vCenter License, and valid vSphere License.
 
-![{85DE0578-4176-4F71-868C-2E21A099852D}](https://github.com/user-attachments/assets/ea6bf9b0-6d12-4513-9ee9-d3c778b66978)
+![image](https://github.com/user-attachments/assets/8d599742-7b9a-48ff-bb19-608387988bc1)
 
-Deliverable 3 - Description goes here
+![image](https://github.com/user-attachments/assets/bf295351-5b6b-486b-89af-cdc098f345ad)
+
+![image](https://github.com/user-attachments/assets/e4d7cff1-f4a7-4670-a977-143b7c728f10)
+
+
+Deliverable 3 - Screenshot showing my named "michael-adm" domain admin user successfully logged into my vCenter environment.
 
 ![{C36EE915-47F4-4256-9B74-5FE206B6D277}](https://github.com/user-attachments/assets/d94e5bf4-ec03-4676-8f6c-7df2410231a2)
 
