@@ -10,3 +10,14 @@
 * The completed configuration should look similar to the screenshot below:
 
 (screenshots)
+
+### Configuring VM Autostart
+> This is useful as it can allow you to queue the boot up of necessary internal infrastructure VMs and services. Additionally, configuring Autostart VMs can help to ensure access to the local virtual environment in the event of a system shutdown or reboot.
+* To configure Autostart VMs, log into your ESXi Server > Navigate to "Host" > Select "Manage" > "System" > "Autostart"
+* From here, Select a VM to configure autostart and click "Enable"
+  * **Make sure to note the order you boot up VMs as some Services may depend/require other services to be up and running to function correctly (ex. FW01)
+
+(Screenshot)
+> Screenshot of my ESXi Server displaying its VM Autostart Configuration
+
+###
