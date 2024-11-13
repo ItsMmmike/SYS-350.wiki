@@ -18,6 +18,6 @@
   * **Make sure to note the order you boot up VMs as some Services may depend/require other services to be up and running to function correctly (ex. FW01)
 
 (Screenshot)
-> Screenshot of my ESXi Server displaying its VM Autostart Configuration
+> ^^ Screenshot of my ESXi Server displaying its VM Autostart Configuration
 
 ###
