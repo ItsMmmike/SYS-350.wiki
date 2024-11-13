@@ -68,5 +68,33 @@
 
 ![image](https://github.com/user-attachments/assets/5e00cdd1-177e-4a6d-8ff5-2d4356ff4779)
 
+### Creating a VM Specification
+> VM Specifications can be useful when deploying a standardized Template Clone as it can allow for additional customization of IP, hostname, storage, and hardware to be applied onto the new VM.
 
-### Creating VM Specification
+* In order to create a new VM Specifications for a given Template VM > Navigate to the VSphere Client Side Menu (top left hamburger menu) > Select “Policies and Profiles” > “VM Customization Specifications”
+
+![image](https://github.com/user-attachments/assets/e1d11121-63b4-4538-b949-5ae5fc77bc77)
+
+![image](https://github.com/user-attachments/assets/799c1a75-b2af-403d-92fb-6857a1cea2ba)
+
+* The completed specification settings should look similar to below
+
+![image](https://github.com/user-attachments/assets/63f3e218-720e-464e-9dd6-3660301878ae)
+
+
+* Screenshot of both my Kali and Rocky 9 VM Specifications 
+
+![image](https://github.com/user-attachments/assets/8ab121cd-286e-41d1-a0db-0c0501c21a1f)
+
+### Deploying Template VMs using an existing Specification Setting
+* To create a new Template VM using Specification Settings, first navigate to vCenter > Right click "template" > "New VM from this Template" > Configure Name + Storage/Folder Location to store the new VM > Under “Clone Options” Select “Customize the Operating System” > Select the desired VM Specification > Configure the necessary system settings > Lastly, Deploy + Test VM Functionality
+
+* Example Template VM Deployment for a new Kali VM:
+
+![image](https://github.com/user-attachments/assets/8974ce5e-edfc-4722-9742-9a694f9269b8)
+
+![image](https://github.com/user-attachments/assets/41bc0575-fa4c-499b-ae42-5ee12c1bd4f9)
+
+![image](https://github.com/user-attachments/assets/c95dcacf-4db5-468c-ae5a-baa762e77bef)
+
+
