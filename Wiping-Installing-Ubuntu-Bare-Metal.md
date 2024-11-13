@@ -21,3 +21,27 @@
 
 ## Installing Chrome Remote Desktop on Ubuntu
 > Chrome Remote Desktop is useful in this environment as it can allow us to remotely manage the server environment.
+>>> * Before configuring Chrome Remote Desktop, we must first install Google Chrome and enable the Chrome Remote Desktop Extension
+
+* To configure Chrome remote desktop, I first navigated to the link [here](https://remotedesktop.google.com/headless) and clicked on “begin” to setup a headless client install on my class workstation.
+
+(Screenshot)
+
+* From here, I downloaded and installed the Chrome Remote Desktop Deb file onto my Ubuntu Server
+```bash
+# Downloads Chrome Remote Desktop (CRDP) install file
+wget https://dl.google.com/linux/direct/chrome-remote-desktop_current_amd64.deb ~/Downloads
+
+# Installs deb file onto system
+sudo apt install ~/Downloads/chrome-remote-desktop_current_amd64.deb
+
+# Run Authorization Script
+DISPLAY= /opt/google/chrome-remote-desktop/start-host --code="<SYSTEM-SPECIFIC-ID-HERE>(**Generate this with your specific CRDP Authorization Session" --redirect-url="https://remotedesktop.google.com/_/oauthredirect" --name=$(hostname)
+```
+* From here, Chrome Remote Desktop will prompt you to enter a new PIN to access your Ubuntu Server
+* Following this, you should now be able to login to your Ubuntu Server via Chrome Remote Desktop
+> Note: Make sure to log out of your user account before attempting to remote into your server as this can cause session conflicts
+
+(Screenshot) - Super13 in CRDP
+
+(Screenshot) - Successful remote session onto Super13 Ubuntu Server via CRDP
