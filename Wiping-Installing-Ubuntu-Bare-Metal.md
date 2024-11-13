@@ -21,7 +21,6 @@
 
 ## Installing Chrome Remote Desktop on Ubuntu
 > Chrome Remote Desktop is useful in this environment as it can allow us to remotely manage the server environment.
->>> * Before configuring Chrome Remote Desktop, we must first install Google Chrome and enable the Chrome Remote Desktop Extension
 
 * To configure Chrome remote desktop, I first navigated to the link [here](https://remotedesktop.google.com/headless) and clicked on “begin” to setup a headless client install on my class workstation.
 
