@@ -29,9 +29,10 @@ echo 'alias openstack="microstack.openstack"' >> ~/.bashrc source ~/.bashrc
 sudo snap get microstack config.credentials.keystone-password
 ```
 
+* Screenshot of me successfully logged into my OpenStack environment and viewing the Web Console's Dashboard
+
 ![image](https://github.com/user-attachments/assets/f6bf9dc7-00ef-47bc-8ceb-e183e4b60663)
 
-> ^^ Screenshot of me successfully logged into my OpenStack environment, viewing the Web Console's Dashboard
 
 ### Launching a New OpenStack Instance (VM)
 > For this section, I will briefly demonstrate how to create and access a new Instance within my OpenStack Server Environment
