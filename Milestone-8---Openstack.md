@@ -6,9 +6,15 @@ In this milestone, we wipe our vCenter and ESXi environment and install OpenStac
 * [[MicroStack Installation]]
 
 ## Reflection:
-(Info on what worked, what didn't, takeaways?)
+* Overall I found this milestone to be an interesting learning experience as this is my first time working in an OpenStack/MicroStack environment.
+* I thought it was cool how you had to remote into each instance via SSH as this felt similar to how Amazon EC2 instances are managed.
+* One thing that I had a bit of trouble working with was the first instance deployment as it took some time to boot up. I wasn't used to working with VMs in the MicroStack Environment, however this was resolved after waiting for the instance to initialize a bit more.
+
 
 ***
 ## Deliverables
-Deliverable # - Description goes here
+Deliverable 1 - Screenshot showing the Chrome Remote Desktop Banner and the current running version of my Super13 Ubuntu Desktop Server.
+(Screenshot)
+
+Deliverable 2 - Screenshot of my working OpenStack Dashboard displaying my running instance as well as identifying information for my environment setup.
 (Screenshot)
