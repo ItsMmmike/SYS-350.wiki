@@ -46,6 +46,6 @@ DISPLAY= /opt/google/chrome-remote-desktop/start-host --code="<SYSTEM-SPECIFIC-I
 
 > ^^ Screenshot of Super13 Successfully added as an available host on my Chrome Remote Desktop management console
 
-(Screenshot)
+![image](https://github.com/user-attachments/assets/76dfa247-3226-4adf-921d-1da89175319a)
 
 > ^^ Successful remote session onto Super13 Ubuntu Server via CRDP
