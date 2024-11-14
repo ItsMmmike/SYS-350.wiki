@@ -14,7 +14,9 @@ In this milestone, we wipe our vCenter and ESXi environment and install OpenStac
 ***
 ## Deliverables
 Deliverable 1 - Screenshot showing the Chrome Remote Desktop Banner and the current running version of my Super13 Ubuntu Desktop Server.
+
 (Screenshot)
 
 Deliverable 2 - Screenshot of my working OpenStack Dashboard displaying my running instance as well as identifying information for my environment setup.
+
 (Screenshot)
