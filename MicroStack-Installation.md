@@ -64,4 +64,3 @@ sudo ssh -i /home/ubuntu/snap/microstack/common/.ssh/id_microstack cirros@<ip_ad
 
 ![{38BF9FF4-2AF6-4DE9-A209-D82F2FC932FA}](https://github.com/user-attachments/assets/99927718-f3d4-4fd8-90a0-2b30ad0b3744)
 
-(Screenshot)
