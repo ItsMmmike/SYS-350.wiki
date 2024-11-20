@@ -36,6 +36,26 @@ sudo snap get microstack config.credentials.keystone-password
 
 ### Launching a New OpenStack Instance (VM)
 > For this section, I will briefly demonstrate how to create and access a new Instance within my OpenStack Server Environment
+* To create a new VM, run the following command:
 
+```bash
+# Launches a new "cirros" instance named "test"
+microstack launch cirros --name test
+```
 
+* After running the command above, you should get additional information on how to access your new VM/Instance using SSH
+  * If you cannot access the new Instance, you may have to wait for it to fully boot up and or ensure that SSH is allowed through your firewall
+> Note: Once you are able to access the Cirros Instance, the default credential for cirros is `"gocubsgo"`
 
+* SSH Access to your new Cirros Instance should look similar to below:
+
+```bash
+# Command used to access your new Cirros Instance via SSH
+sudo ssh -i /home/ubuntu/snap/microstack/common/.ssh/id_microstack cirros@<ip_address>
+```
+
+(Screenshot of successful ssh)
+
+* To verify our new instance creation, we can also navigate to the "instances" tab on our MicroStack Server's Web GUI dashboard (ex. https://10.20.20.1/project/instances --> You should see our new "test" instance)
+
+(Screenshot of new instance on Web GUI)
