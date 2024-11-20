@@ -54,13 +54,14 @@ microstack launch cirros --name test
 sudo ssh -i /home/ubuntu/snap/microstack/common/.ssh/id_microstack cirros@<ip_address>
 ```
 
-(Screenshot of successful ssh)
+![{5E92127B-2D1C-4D9A-AE77-11D137E7BBB4}](https://github.com/user-attachments/assets/d6236198-a3bf-491d-9424-9e40261e13d4)
 
 * To verify our new instance creation, we can also navigate to the "instances" tab on our MicroStack Server's Web GUI dashboard (ex. https://10.20.20.1/project/instances --> You should see our new "test" instance)
 
-(Screenshot of new instance on Web GUI)
+![{805DFE50-A65C-4531-9F97-2384C76D1258}](https://github.com/user-attachments/assets/9f5dbf3c-aa2b-4d49-adab-466034c95069)
 
 * You can also use the Web GUI to remotely access your instance's console. To do this navigate to "Project" > "Compute" > "Instances" > "test" > "Console" > Select "Click here to show only console" to open a new Spice Client Window to your instance.
 
 ![{38BF9FF4-2AF6-4DE9-A209-D82F2FC932FA}](https://github.com/user-attachments/assets/99927718-f3d4-4fd8-90a0-2b30ad0b3744)
 
+![{ACF74048-AA86-43B7-B9BC-DE04AC6E652C}](https://github.com/user-attachments/assets/2c331c12-2552-4b32-92ac-6c2214fe2486)
