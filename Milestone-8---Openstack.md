@@ -19,4 +19,4 @@ In this milestone, we wipe our vCenter and ESXi environment and install OpenStac
 
 **Deliverable 2** - Screenshot of my working OpenStack Dashboard displaying my running instance as well as identifying information for my environment setup.
 
-(Screenshot)
+![{3A7AECD7-1BE9-4CFB-ABE6-35B1678DDDDE}](https://github.com/user-attachments/assets/9ee8852b-8366-4559-adc5-f565a6936e83)
