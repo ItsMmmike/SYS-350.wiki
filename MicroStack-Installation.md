@@ -59,3 +59,9 @@ sudo ssh -i /home/ubuntu/snap/microstack/common/.ssh/id_microstack cirros@<ip_ad
 * To verify our new instance creation, we can also navigate to the "instances" tab on our MicroStack Server's Web GUI dashboard (ex. https://10.20.20.1/project/instances --> You should see our new "test" instance)
 
 (Screenshot of new instance on Web GUI)
+
+* You can also use the Web GUI to remotely access your instance's console. To do this navigate to "Project" > "Compute" > "Instances" > "test" > "Console" > Select "Click here to show only console" to open a new Spice Client Window to your instance.
+
+![{38BF9FF4-2AF6-4DE9-A209-D82F2FC932FA}](https://github.com/user-attachments/assets/99927718-f3d4-4fd8-90a0-2b30ad0b3744)
+
+(Screenshot)
