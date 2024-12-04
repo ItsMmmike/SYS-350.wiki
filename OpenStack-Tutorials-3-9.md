@@ -1,12 +1,10 @@
 # OpenStack Tutorials
 > For this Milestone, we will briefly review each OpenStack component and services using the Official Documentation found on the Ubuntu Website [here](https://ubuntu.com/openstack/tutorials). This can be used as a helpful reference for becoming more familiar with our OpenStack environment as well as better understanding how to configure OpenStack Permissions and Services.
 
-service tutorial (3-9) on Ubuntu's Official
-
 ### Overview/Key Terms:
-* Step needed to complete task
-
-(screenshots)
+* `OpenStack` - A collection of open source projects configured to work together to provide a public/private cloud environment.
+* `Sunbeam` - Automation Tools used to help make OpenStack deployments more easier and accessible to install. (Project managed by the OpenInfra Foundation or OIF).
+* `MicroStack` - A lightweight version of OpenStack based on Sunbeam used to smaller-scale cloud environment deployments. Important to note that MicroStack contains only the core services needed for OpenStack to run.
 
 ## Tutorial 3 - Services
 > Mini info blurb here
