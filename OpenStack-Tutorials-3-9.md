@@ -128,10 +128,53 @@ openstack hypervisor list
 ![image](https://github.com/user-attachments/assets/75773fe5-41f2-4b86-912f-31fe4e36f133)
 
 ## Tutorial 5 - Templates
-> Mini info blurb here
-* Step needed to complete task
+> In this tutorial section, I will be reviewing how to mange images and flavors from within OpenStack.
 
-(screenshots)
+### OpenStack Images
+* To my understanding, Images are templates that are used to create new instances on an OpenStack Server (Similar to templates for creating a new VM).
+* In order to upload a new image template to OpenStack, you must first have a valid KVM .img file for your selected OS downloaded onto your system. From here we can upload the image to OpenStack using either the CLI or GUI Methods described below.
+
+```bash
+# Command used to upload a new image to OpenStack's Glance Storage Service
+openstack image create --disk-format qcow2 --min-disk <int/GB> --min-ram <int/MB> --file <filepath-to-template-.img> --private <name-of-new-image-template>
+
+# Command used to verify successful image upload
+openstack image list
+```
+
+* To add a new KVM image to Openstack, you can follow the steps below:
+  * In the OpenStack Dashboard, navigate to "Admin" > "Compute" > "Images" > then click on "Create Image"
+
+![image](https://github.com/user-attachments/assets/4bbee45b-5372-4bea-a1a8-e53ec3ae48dc)
+
+  * From here, provide the necessary info to upload/create your new image, then click on "Create Image" when complete. (You should now see your new image  appear under your available Images.
+
+![image](https://github.com/user-attachments/assets/6e7933b3-9bb7-483e-ab86-2aa03c82f3f1)
+
+![image](https://github.com/user-attachments/assets/dfbd3a96-f79b-4882-aa4a-d6200cf5a806)
+
+### OpenStack Flavors
+* To my understanding, Flavors in OpenStack are used as a template to configure the virtual resources for a new instance during its provisioning process.
+* In order to configure a new Flavor via the OpenStack CLI, we can run the commands below:
+
+```bash
+# Command used to create a new OpenStack Flavor
+openstack flavor create --ram <int/MB> --disk <int/GB> --vcpus <int> <name-of-new-flavor>
+
+# Command used to lists all flavors available on your OpenStack Server
+openstack flavor list
+```
+
+* To add a new Flavor to OpenStack via the web console, follow the steps below:
+  * Navigate to "Admin" > "Compute" > "Flavors" > Click on "Create Flavor"
+
+![image](https://github.com/user-attachments/assets/c946cc6f-8226-468f-849a-3ab479e1cefc)
+
+  * From here, provide the necessary info to create your new Flavor, then click on "Create Flavor" to finalize this process. (Our new Flavor should now appear under available Flavors).
+
+![image](https://github.com/user-attachments/assets/89edd967-c754-427a-ade9-4b7e7029f257)
+
+![image](https://github.com/user-attachments/assets/410021f2-10c0-447a-b13e-d0de0ec2ab40)
 
 ## Tutorial 6 - Identities
 > Mini info blurb here
