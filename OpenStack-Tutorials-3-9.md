@@ -73,10 +73,59 @@ openstack hypervisor list
 * Additionally, it provides an API that allows you manage your OpenStack Storage volumes similar to other SDS (Software Defined Storage) solutions.
 
 ## Tutorial 4 - Dashboard
-> Mini info blurb here
+> In this tutorial section, I will be covering basic navigation through the OpenStack dashboard menu as well as how to add a new admin user.
 * Step needed to complete task
 
-(screenshots)
+### Changing Dashboard Theme
+* To change the theme of the OpenStack Dashboard, you first need to login to the web console. From here you can select the dropdown for the user account and then you can select a different theme to apply to your dashboard.
+
+![image](https://github.com/user-attachments/assets/89dfb5e8-2878-47b1-b37a-15b236b45c1f)
+
+### Adding a New Admin User
+* In order to add a new admin user onto OpenStack, first login to the OpenStack web console. From here, navigate to the left menu tab, then open the drop down for "Identity" > Select "Users" > Then create a new user for the new admin account
+
+![image](https://github.com/user-attachments/assets/71830cf6-9b9e-4a5c-80cc-fbb22d165e60)
+
+* From here, enter in a new Username and Password for the new user account. To ensure that this user has admin privileges, make sure to add this user to the "admin" project with the "admin" role (this makes sure that the user has necessary admin permissions for your OpenStack environment). 
+
+![image](https://github.com/user-attachments/assets/6c302b3d-6af1-479f-87d2-2b3b71645f11)
+
+* When complete select "Create User" to create the new admin user account via the web console. (This new user should now also be able to login to the OpenStack web console/dashboard and have access similar to the default admin user)
+
+![image](https://github.com/user-attachments/assets/1f212957-12e4-482f-987d-bd4ed35eb1ae)
+
+> ^^ Screenshot of me successfully creating a new "test" admin user via my OpenStack web console.
+
+### Project Menu Navigation
+* To access a given project, navigate to the OpenStack Dashboard and locate your current project using the drop-down menu located at the top left of the screen. (This shows the name of the current project and give you the option to switch over to working with other projects if available)
+
+![image](https://github.com/user-attachments/assets/0cce7fa3-b5a4-4dad-9b7f-713d43df7268)
+
+* From here, you would be able to use the "Project" menu dropdown of the left hand side of the screen to interact with specific resources/elements for you selected project (this includes API Access, Compute resource management, and Network resource management).
+
+![image](https://github.com/user-attachments/assets/b6cb4418-9b42-4214-ab86-4484db005230)
+
+### Admin Menu Navigation
+* The Admin Menu can be found under the left hand tab menu on the OpenStack Dashboard.
+* When clicking on the "admin" menu dropdown, you will have access to five sections:
+  * **Overview** - Displays metrics on usage between all projects on the server.
+  * **Compute** - Allows the admin to access to all global computer resources such as hypervisors
+  * **Network** - Provides access to all global network resources on the OpenStack environment which includes RBAC policies.
+  * **System** - Allows the admin user to find various info about the system.
+
+![image](https://github.com/user-attachments/assets/bec84f91-ebc8-4b01-87cf-4ec8343e5690)
+
+### Identity Menu Navigation
+* The Identity menu can be found under the left hand tab menu on the OpenStack Dashboard. This menu is important as it can allow you to setup users, groups, and permission access for your OpenStack environment.
+* When clicking on the "identity" menu dropdown, you will have access to six sections:
+  * **Domains** - Allows you to configure domains for your OpenStack environment
+  * **Projects** - Menu used to manage/control access to project accounts
+  * **Users** - Allows you to view and manage all user accounts within your OpenStack environment
+  * **Groups** - Allows you to configure/manage user groups
+  * **Roles** -  Allows you to setup up user roles for OpenStack
+  * **Application Credentials** - Allows you to create/manage API Token credentials for applications
+
+![image](https://github.com/user-attachments/assets/75773fe5-41f2-4b86-912f-31fe4e36f133)
 
 ## Tutorial 5 - Templates
 > Mini info blurb here
