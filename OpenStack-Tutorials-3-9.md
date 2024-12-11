@@ -177,8 +177,57 @@ openstack flavor list
 ![image](https://github.com/user-attachments/assets/410021f2-10c0-447a-b13e-d0de0ec2ab40)
 
 ## Tutorial 6 - Identities
-> Mini info blurb here
-* Step needed to complete task
+> In this tutorial section, I will be going over how to configure and interact with various elements of OpenStack's Identity Management such as Domains, Roles, Projects, Users and Groups, as well as Membership and Assignments.
+
+### **Domain Management
+> Note: I faced some issues when attempting to setup Domain Management, however the notes below should outline how to create a new OpenStack Domain and Domain User.
+
+```bash
+# Command used to create a new OpenStack Domain
+openstack domain create --description "<Brief-description-goes-here>" <new-domain-name>
+
+# Command used to list all available Domains on OpenStack
+openstack domain list
+
+# Command used to create and assign permissions for a new admin domain user
+openstack user create --domain <name-of-new-domain> --password <password-goes-here> admin (<--- Note: Username goes here)
+openstack role add --domain <name-of-new-domain> --user-domain <name-of-new-domain> --user admin admin (<--- Note: This is the name of the new "admin" role for this domain)
+```
+
+> Notice: Some workarounds are also needed in order to enable multidomain access to work on MicroStack (outlined below)
+
+```bash
+# Troubleshooting Notes
+
+# Enabling multidomain support for OpenStack Horizon (user login portal)
+## Navigate to "/var/snap/microstack/common/etc/horizon/local_settings.d" --> Use text editor to edit file "*_Snap_Tweaks.py" and add the following line
+HORIZON_KEYSTONE_MULTIDOMAIN='TRUE'
+
+# Restart the Horizon Service using Snap
+sudo snap restart microstack.horizon-uwsgi
+
+```
+
+* Following the steps from the troubleshooting notes, you should now be able to login to the Dashboard using our new user domain
+
+![image](https://github.com/user-attachments/assets/d52af8ef-f313-4799-a6df-7695f63c1d51)
+
+![image](https://github.com/user-attachments/assets/e8618536-63b3-4c84-94de-e895d9ddae29)
+
+
+> Note: It is also normal to see errors at the top right of the screen after first login here due to there not being any projects created or assigned to this domain.
+
+
+### Role Management
+
+
+### Project Management
+
+
+### User and Group Management
+
+
+### Membership and Assignment Management
 
 (screenshots)
 
