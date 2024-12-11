@@ -68,6 +68,9 @@ openstack hypervisor list
 
 
 ### Cinder Service
+* To my understanding, the Cinder Service is used by OpenStack to manage its storage. 
+* It is responsible for scheduling, creating, and removing storage volumes on a given OpenStack Server.
+* Additionally, it provides an API that allows you manage your OpenStack Storage volumes similar to other SDS (Software Defined Storage) solutions.
 
 ## Tutorial 4 - Dashboard
 > Mini info blurb here
