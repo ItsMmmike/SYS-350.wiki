@@ -5,9 +5,4 @@ In this Milestone, we go through OpenStack Tutorials on Ubuntu's Official websit
 * [[OpenStack Tutorials 3-9]]
 
 ## Reflection:
-(Info on what worked, what didn't, takeaways?)
-
-***
-## Deliverables
-Deliverable # - Description goes here
-(Screenshot)
+* Overall I thought that this Milestone was interesting as I didn't have much experience working with OpenStack. I appreciated the Tutorial documentation as I found it helpful in bettering my understanding working with the different services and components used to run OpenStack. One thing that I did have a bit of trouble with was configuring Domains for Openstack, however this was resolved though after some more research online and troubleshooting.
