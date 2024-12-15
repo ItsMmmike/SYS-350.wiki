@@ -18,6 +18,8 @@ In this advanced course students will investigate current server based virtualiz
 * [[Milestone 8 - Openstack]]
 * [[Milestone 9 - Openstack Tutorials]]
 * [[Milestone 10 - Openstack & Windows]]
+* [[Milestone 11 - HyperV]]
+* [[Milestone 12 - HyperV Linked Clones and Automation]]
 
 ### Misc Docs/Notes:
 * [[Labs]]
