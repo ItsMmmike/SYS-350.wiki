@@ -290,10 +290,15 @@ openstack role add --project <project-name-here> --project-domain <domain-name-h
 ```
 
 ## Tutorial 7 - Multi-tenancy
-> Mini info blurb here
-* Step needed to complete task
+> In this tutorial section, I briefly cover how to enable multi-tenancy in OpenStack, Managing Global and tenant resoruces, as well as how to create new Key Pairs.
 
-(screenshots)
+### Key Notes for this Section
+* This tutorial mostly goes over the process of managing a variety of different user accounts that can reside on different OpenStack domains
+  * (*refer to the previous section for more info on creating domains + user accounts for domains)
+* It is also important to note that some objects/resources are global in openstack such as public instance templates, external netoworks, and roles (ex. "openstack image list" --> shows all images available to your openstack environment).
+
+### Creating a Project Specific Key Pair
+* Here we create a new SSH Keypair that will be used in a later demo of an instance provisioning
 
 ## Tutorial 8 - Network
 > Mini info blurb here
