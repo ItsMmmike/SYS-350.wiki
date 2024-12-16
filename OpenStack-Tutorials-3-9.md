@@ -300,11 +300,31 @@ openstack role add --project <project-name-here> --project-domain <domain-name-h
 ### Creating a Project Specific Key Pair
 * Here we create a new SSH Keypair that will be used in a later demo of an instance provisioning
 
+```bash
+# Command used to create a new SSH key pair in Openstack
+openstack keypair create --private-key <./name-of-new-key-file.pem> <name-of-new-key-file>
+
+# Command used to list the available openstack SSH keypairs
+openstack keypair list
+```
+
 ## Tutorial 8 - Network
-> Mini info blurb here
-* Step needed to complete task
+> In this section, we will cover how to view and manage different network resources in OpenStack
+
+### Display Network Topology
+* Networking is managed by the OpenStack Neutron Service
+* In order to launch instances, the following network resources are required:
+  * `Networks` - SDN Virtual Networks that can be created for use by instances
+  * `Subnets` - IP Addressing services used to create separate Virtual Networks inside of Openstack
+  * `Routers` - Used to connect multiple subnets together inside of OpenStack
+  * `Floating IPs` - Mechanism that allows access into a given instance from the External Network via NAT
+  * `Security Groups` - Basically Network ACLs used to restrict and limit access to/from a given instance.
+
+* To display the current network topology > Navigate to the OpenStack Web GUI > Select "Project" > "Network> and click on "Network Topology" from the dropdown.
 
 (screenshots)
+
+### Manage OpenStack Networks and Subnets
 
 ## Tutorial 9 - Instances
 > Mini info blurb here
