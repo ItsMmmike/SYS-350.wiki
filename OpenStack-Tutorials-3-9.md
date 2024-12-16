@@ -192,6 +192,7 @@ openstack domain list
 # Command used to create and assign permissions for a new admin domain user
 openstack user create --domain <name-of-new-domain> --password <password-goes-here> admin (<--- Note: Username goes here)
 openstack role add --domain <name-of-new-domain> --user-domain <name-of-new-domain> --user admin admin (<--- Note: This is the name of the new "admin" role for this domain)
+
 ```
 
 > Notice: Some workarounds are also needed in order to enable multidomain access to work on MicroStack (outlined below)
@@ -201,7 +202,7 @@ openstack role add --domain <name-of-new-domain> --user-domain <name-of-new-doma
 
 # Enabling multidomain support for OpenStack Horizon (user login portal)
 ## Navigate to "/var/snap/microstack/common/etc/horizon/local_settings.d" --> Use text editor to edit file "*_Snap_Tweaks.py" and add the following line
-HORIZON_KEYSTONE_MULTIDOMAIN='TRUE'
+OPENSTACK_KEYSTONE_MULTIDOMAIN_SUPPORT='TRUE'
 
 # Restart the Horizon Service using Snap
 sudo snap restart microstack.horizon-uwsgi
@@ -219,17 +220,74 @@ sudo snap restart microstack.horizon-uwsgi
 
 
 ### Role Management
+* In Openstack, roles are used to manage and assign user permissions to access various resources provided on the cloud environment.
 
+```bash
+# Command use to create a new user role
+openstack role create <role-name-here>
+
+# Command used to list all available roles
+openstack role list
+
+```
 
 ### Project Management
+* In OpenStack, Projects are used by the system's services to group and isolate various system resources.
+* Additionally, a given domain can be assigned multiple different projects in order to better control access to system resources such as volume storage and instance compute.
 
+```bash
+# Command used to create a new project for a specified domain
+openstack project create --domain <name-of-openstack-domain> <new-name-of-project>
+
+# Command use to list all available projects for the specified domain
+openstack project list --domain <name-of-openstack-domain-here>
+
+```
 
 ### User and Group Management
+* To create a new user for a given domain, you can use the following commands below:
 
+```bash
+# Command used to create a new user for the specified domain
+openstack user create --domain <openstack-domain-name-goes-here> --password <user-pass-goes-here> <name-of-new-user>
+
+# Command used to list the available users for the specified openstack domain
+openstack user list --domain <openstack-domain-name-goes-here>
+
+```
+
+* To create a new user group, you can user the commands below:
+
+```bash
+# Command use to create a new group for the specified domain
+openstack group create --domain <openstack-domain-name-goes-here> <name-of-new-user-group-here>
+
+# Command used to list the available groups for the specified openstack domain
+openstack group list --domain <openstack-domain-name-goes-here>
+
+```
 
 ### Membership and Assignment Management
+* To add a user to a new group, use the following commands below:
 
-(screenshots)
+```bash
+# Command used to add a new user to the specified domain group
+openstack group add user --group-domain <name-of-openstack-domain-here> --user-domain <name-of-openstack-domain-here> <name-of-domain-group-here> <name-of-domain-user-here>
+
+# Command used to add a role to a specified project group
+openstack role add --project <name-of-project-here> --group <name-of-group-here> --group-domain <name-of-openstack-domain-here> <name-of-role-here>
+
+```
+
+# Finalize Creation of Admin User for New Domain
+* Following the creation of a new Admin User for a given domain, it is recommended to run the following commands to assign necessary project roles and permissions.
+
+```bash
+# commands use to assign member and admin roles for a new OpenStack domain admin user
+openstack role add --project <project-name-here> --project-domain <domain-name-here> --user <name-of-user-here> --user-domain <domain-name-here> member
+openstack role add --project <project-name-here> --project-domain <domain-name-here> --user <name-of-user-here> --user-domain <domain-name-here> admin
+
+```
 
 ## Tutorial 7 - Multi-tenancy
 > Mini info blurb here
