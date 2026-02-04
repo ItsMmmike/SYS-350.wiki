@@ -23,12 +23,12 @@ For this installation, I used the following specs for the new VM deployment:
 ![image](https://github.com/user-attachments/assets/1fa8cbbf-3a5d-4b35-8e32-e31cc28c2277)
 
 The following specs were used for the deployment of the Mgmt01 VM:
-* Name: `FW01`
+* Name: `Mgmt01`
 * 2 CPU
 * 5GB RAM
 * 30GB Storage (Thin Provision)
 * NET-Adapter_1: (VM Network) --> Switch over to (Internal-Net) after completing basic config
-* CD/ROM: "pfSense-CE-2.7.0.iso"
+* CD/ROM: "xubuntu-22.04-desktop-amd64.iso"
 
 ## Extra Notes:
 * This VM will be used to complete the setup and installation of `FW01` via the Web GUI
