@@ -4,7 +4,7 @@ In this guide, I briefly cover the process of configuring Datastores and Virtual
 > Note: For both tasks, you will need to have already configured basic networking and the network management port as we will be configuring the ESXi Server via the Web Interface.
 
 ## Configuring Datastores
-I order to configure Datastores on the ESXi Web Interface: 
+In order to configure Datastores on the ESXi Web Interface: 
 1. First navigate over to `Storage` > Select `Datastores` > Click on `New Datastore`
 2. Select `Create new VMFS datastore`
 3. Specify the storage device to use for the new datastore + specify a new datastore name (In my case, I used: `datastore1-super13`)
