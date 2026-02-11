@@ -11,7 +11,7 @@
 * On Mgmt01, mount the ISO Installer File onto the VM's CD/DVD ROM drive
 * Next, verify that the ISO file has successfully mounted to your Linux system 
   * This can be done by running the following command: `cd /media/<user>/VMware\ VCSA/vcsa-ui-installer/lin64`
-  * If the ISO file did not mount, you can use this command instead to mount the ISO file to your system: `sudo mount /dev/cdrom /mnt"
+  * If the ISO file did not mount, you can use this command instead to mount the ISO file to your system: `"sudo mount /dev/cdrom /mnt"`
 
 ![image](https://github.com/user-attachments/assets/79147c1d-8c61-45a4-9ef0-3ce5f8b69edf)
 
